@@ -1,0 +1,28 @@
+package com.myProject;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+
+import jakarta.servlet.RequestDispatcher;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+@WebServlet("/first.jsp")
+public class message extends HttpServlet{
+	public void service(HttpServletRequest req,HttpServletResponse res) throws IOException, ServletException {
+		int a = Integer.parseInt(req.getParameter("val1"));
+		int b = Integer.parseInt(req.getParameter("val2"));
+		int sum = a+b;	
+		RequestDispatcher rd = req.getRequestDispatcher("add");
+		req.setAttribute("k", sum);
+		rd.forward(req, res);
+ 	
+
+		}
+
+
+
+}

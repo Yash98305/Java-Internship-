@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="Controller.jsp">
+<label for="name">
+<input type="text" id ="name" name="name" value = "name" placeholder="Enter your name" >
+</label>
+
+<label for="email">
+<input type="text" id ="email" name="email" value = "email" placeholder="Enter your email" >
+</label>
+
+<label for="password">
+<input type="text" id ="password" name="password" value = "password" placeholder="Enter your password" >
+</label>
+
+<label for="role">
+<input type="radio" id ="role" name="role" value = "admin">
+<input type="radio" id ="role" name="role" value = "user">
+</label>
+</form>
+
+</body>
+</html>

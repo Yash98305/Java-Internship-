@@ -1,0 +1,22 @@
+package com.myProject;
+
+import java.io.IOException;
+import java.io.PrintWriter;
+
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+public class message extends HttpServlet{
+	public void doPost(HttpServletRequest req,HttpServletResponse res) throws IOException {
+		int a = Integer.parseInt(req.getParameter("val1"));
+		int b = Integer.parseInt(req.getParameter("val2"));
+		int sum = a+b;	
+		PrintWriter out= res.getWriter();
+		out.print(a+" + "+ b +" = "+ sum);
+
+		}
+
+
+
+}

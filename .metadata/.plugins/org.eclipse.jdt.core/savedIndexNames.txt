@@ -1,0 +1,6 @@
+INDEX VERSION 1.134+C:\Users\Yashp\OneDrive\Desktop\web optimization intern\.metadata\.plugins\org.eclipse.jdt.core
+453943458.index
+1922072089.index
+2678041987.index
+603182324.index
+1865797976.index

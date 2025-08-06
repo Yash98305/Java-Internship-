@@ -1,0 +1,5 @@
+INDEX VERSION 1.134
+C:\Users\Yashp\OneDrive\Desktop\web optimization intern\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2280516299.index
+\myProject\src\main\java
+C:\Users\Yashp\OneDrive\Desktop\web optimization intern\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\328853050.index
+\newProject\src\main\java
