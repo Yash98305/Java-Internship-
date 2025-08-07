@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<session version="1.0">
-<refactoring comment="Delete resource &apos;newProject/src/main/webapp/LoginController.jsp&apos;" deleteContents="false" description="Delete resource &apos;newProject/src/main/webapp/LoginController.jsp&apos;" element1="/newProject/src/main/webapp/LoginController.jsp" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1754480343495"/>
-</session>
